@@ -10,6 +10,8 @@
   5. [Adventure](adventure)
   6. [Arena](#arena)
 - [Informações](#info)
+  1. [Atributos](#atributos)
+  2. [Vantagens e Desvantagens](#procon)
 - [Melhorando](#melhorando)
 
 <a name="inicio"></a>
@@ -102,7 +104,8 @@ Na [páginal inicial](#inicio) é possivel ver seu ranking clicando no **ícone 
 
 ## 2. Entendendo as Informações
 
-### 2.1 O Axie
+<a name="atributos"></a>
+### 2.1 Atributos
 
 **Cada Axie tem 4 atributos:** Health (Vida), Speed (Velocidade), Skill (Habilidade) e Morale (Moral).
 
@@ -123,7 +126,7 @@ Cada atributo tem sua função própria:
 -----
 
 
-
+<a name="procon"></a>
 ### 2.2 Vantagens e Desvantagens
 
 Cada **Axie** pertence a uma **CLASSE**.
