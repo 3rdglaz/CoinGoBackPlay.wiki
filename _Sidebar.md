@@ -6,5 +6,6 @@
   5. [Adventure](adventure)
   6. [Arena](#arena)
 - [Informações](#info)
+  1. [Atributos](#atributos)
+  2. [Vantagens e Desvantagens](#procon)
 - [Melhorando](#melhorando)
-
